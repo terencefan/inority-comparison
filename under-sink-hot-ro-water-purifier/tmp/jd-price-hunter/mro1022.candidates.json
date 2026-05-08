@@ -1,0 +1,65 @@
+{
+  "key": "mro1022",
+  "query": "美的 MRO1022-R 京东自营",
+  "retrievedAt": "2026-05-08T11:54:33.708Z",
+  "searchUrl": "https://search.jd.com/Search?keyword=%E7%BE%8E%E7%9A%84%20MRO1022-R%20%E4%BA%AC%E4%B8%9C%E8%87%AA%E8%90%A5",
+  "title": "美的 MRO1022 - 商品搜索 - 京东",
+  "candidates": [
+    {
+      "pid": "100216835607",
+      "seller": "美的京东自营旗舰店",
+      "storeType": "self",
+      "title": "美的星河真沸腾2.0加热净水器1000G家用厨下即滤净饮热一体0阻垢",
+      "image": "jfs/t1/430354/30/3575/213925/69f722feF15de3e67/00833203205fd5f7.png",
+      "itemUrl": "https://item.jd.com/100216835607.html"
+    },
+    {
+      "pid": "10201301921990",
+      "seller": "美的加热净水器旗舰店",
+      "storeType": "official",
+      "title": "美的星河真沸腾2.0加热净水器0阻垢剂家用母婴直饮净热一体机温热双水厨下RO反渗透净水机接自来水 星河真沸腾2.0 净热一体机",
+      "image": "jfs/t1/425927/15/10546/216067/69f1a1ffFd776b055/0083320320931a92.jpg",
+      "itemUrl": "https://item.jd.com/10201301921990.html"
+    },
+    {
+      "pid": "10213984855230",
+      "seller": "美的（Midea）净饮水旗舰店",
+      "storeType": "official",
+      "title": "美的（Midea）家用加热净水器 星河真沸腾2.0净水器加热直饮一体机温热水 RO反渗透 0阻垢剂厨下即滤净饮机 【星河真沸腾2.0】5.5L/min | 5年长效RO膜",
+      "image": "jfs/t1/429592/3/8360/200792/69faf673F1b99608a/008332032057f8d1.jpg",
+      "itemUrl": "https://item.jd.com/10213984855230.html"
+    },
+    {
+      "pid": "10216833508545",
+      "seller": "美的智慧生活官方旗舰店",
+      "storeType": "official",
+      "title": "美的（Midea）家用加热净水器 星河真沸腾2.0直饮净热一体机温热水 5.5L/min RO反渗透 厨下即滤净饮机1000G 【星河真沸腾2.0】5.5L/min｜5年RO",
+      "image": "jfs/t1/427030/24/7392/192329/69f409a9Fbc3dc90e/0083320320bd8fec.png",
+      "itemUrl": "https://item.jd.com/10216833508545.html"
+    },
+    {
+      "pid": "10112533203869",
+      "seller": "美的净水旗舰店",
+      "storeType": "official",
+      "title": "美的（Midea）加热净水器家用星河真沸腾2.0直饮净热一体机5年长效RO膜0阻垢剂温热水反渗透厨下即滤净饮机1000G 【真沸腾2.0】全新升级触显双控",
+      "image": "jfs/t1/433189/21/1792/218348/69fc95a4Fc4f42200/00833203202b4f43.jpg",
+      "itemUrl": "https://item.jd.com/10112533203869.html"
+    },
+    {
+      "pid": "10200752389875",
+      "seller": "美的集团官方旗舰店",
+      "storeType": "official",
+      "title": "美的家用加热净水器 星河真沸腾直饮净热一体机温热水1800G 4.5L/min反渗透厨下即滤净饮机1000G净饮机 【星河真沸腾2.0】5.5L/min｜5年RO",
+      "image": "jfs/t1/432583/38/3305/579343/69fc4f2aFbff1474b/0083320320ad2c7f.png",
+      "itemUrl": "https://item.jd.com/10200752389875.html"
+    },
+    {
+      "pid": "10164992047798",
+      "seller": "美的净饮水官方旗舰店",
+      "storeType": "official",
+      "title": "美的（Midea）净水器家用加热直饮一体机星河真沸腾2.0反渗透RO厨下式净饮机大通量0阻垢剂厨房专用台下用过滤器 【升级星河真沸腾2.0】流速龙头升级",
+      "image": "jfs/t1/430304/30/7700/156311/69fc6f52Fe0a14def/0083320320a75f53.jpg",
+      "itemUrl": "https://item.jd.com/10164992047798.html"
+    }
+  ]
+}
