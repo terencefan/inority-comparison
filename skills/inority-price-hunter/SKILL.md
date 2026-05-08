@@ -1,6 +1,6 @@
 ---
 name: inority-price-hunter
-description: Gather price snapshots for comparison reports and buying guides, including SMZDM historical lows/deal pages, Taobao/Tmall current prices, JD.com current prices, store names, original/list prices, coupon prices, preorder prices, estimated final prices, login-state browser flows, manual slider/captcha handoff, and rapidocr extraction from product images. Use when the user asks for 什么值得买, SMZDM, 历史低价, 今年低价, 去年低价, 参考价格, 好价, 淘宝价格, 天猫价格, 京东价格, 淘天价格, 电商当前价格, 店铺价, 划线价, 原价, 券后价, 预售价, 到手价, 预估到手价, 商品图价格, or when `$inority-comparison` needs price context.
+description: Gather price snapshots for comparison reports and buying guides, including SMZDM historical lows/deal pages, Taobao/Tmall current prices, JD.com current prices, store names, original/list prices, coupon prices, preorder prices, estimated final prices, login-state browser flows, manual slider/captcha handoff, and rapidocr extraction from product images. Use when the user asks for 什么值得买, SMZDM, 历史低价, 历史最低价, 今年低价, 去年低价, 参考价格, 好价, 淘宝价格, 天猫价格, 京东价格, 淘天价格, 电商当前价格, 店铺价, 划线价, 原价, 券后价, 预售价, 到手价, 预估到手价, 商品图价格, or when `$inority-comparison` needs price context.
 ---
 
 # Inority Price Hunter
@@ -50,7 +50,7 @@ For SMZDM, prefer this SKU-row table:
 
 For Taobao/Tmall and JD.com, prefer this SKU-row table:
 
-`商品/SKU | 店铺 | 原价 | 券后价 | 预售价 | 预估到手价 | 历史低价 | 检索时间`
+`商品/SKU | 店铺 | 原价 | 券后价 | 预售价 | 预估到手价 | 历史最低价 | 检索时间`
 
 Rules:
 
@@ -68,7 +68,7 @@ Keep these fields separate:
 - `券后价`: current visible coupon/sale price near the purchase module for normal, non-preorder products.
 - `预售价`: visible preorder price for products explicitly marked as preorder or presale. Do not duplicate the preorder price into `原价` or `券后价`.
 - `预估到手价`: final or estimated price after coupons, platform discounts, store discounts, national subsidy, trade-in, membership, or customer-service-promoted discount.
-- `历史低价`: the matched SMZDM historical-low price for the same product/SKU from the preceding SMZDM bottom-price workflow. Use `🔴 N/A` if the historical-low sample cannot be confidently mapped to the same SKU.
+- `历史最低价`: the matched SMZDM historical-low price for the same product/SKU from the preceding SMZDM bottom-price workflow. Use `🔴 N/A` if the historical-low sample cannot be confidently mapped to the same SKU.
 - `检索时间`: `YYYY-MM-DD`.
 
 Do not average prices. If multiple final-price claims appear, record the most relevant visible claim and explain the condition in the note.
