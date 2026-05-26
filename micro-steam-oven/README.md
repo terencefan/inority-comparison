@@ -1,65 +1,66 @@
 # 微蒸烤一体机调研
 
-整理日期：2026-05-08
+整理日期：2026-05-26
 
 ## 候选产品
 
-本次候选为 **凯度 ZRPro 二代、凯度 TRPro、凯度 GRPro、美的 R6S/GR6S、美的 R6 Pro/GR6 Pro**。美的 R6S 官方商品页主标题写的是“美的知味2.0嵌入式微蒸烤一体机GR6S”，同一页面到货提醒文案里出现“美的R6S知味2.0...GR6S”，所以本文用 **美的 R6S/GR6S** 标注。美的 R6 Pro 官方商品页写的是“GR6PRO”，官方说明书产品型号写“GR6 Pro”，所以本文用 **美的 R6 Pro/GR6 Pro** 标注。
+本次候选为 **凯度 ZRPro 二代、凯度 TRPro、凯度 GRPro、美的 R6S/GR6S（2025 款 55L）、美的 R6S 二代/GR6S 二代、美的 R6 Pro/GR6 Pro**。美的 2025 款官方商品页主标题写的是“美的知味2.0嵌入式微蒸烤一体机GR6S”，同一页面到货提醒文案里出现“美的R6S知味2.0...GR6S”，所以本文把这一代标注为 **美的 R6S/GR6S（2025 款 55L）**。2026 年 4 月至 5 月公开新品稿与渠道页开始出现 **知味感 R6S 二代 / GR6S 二代**，并给出 60L、1150W 旺火微波、2600W 瞬透鲜蒸等新口径[@45](https://product.suning.com/0030000470/12447212275.html)[@46](https://www.ithome.com/0/951/671.htm)。由于本次还没找到 R6S 二代的官方说明书，二代缺失字段继续保守标 `🔴 N/A`。美的 R6 Pro 官方商品页写的是“GR6PRO”，官方说明书产品型号写“GR6 Pro”，所以本文用 **美的 R6 Pro/GR6 Pro** 标注。
 
 | 机型 | 核心卖点 | 适合人群 | 主要短板 |
 | --- | --- | --- | --- |
 | 凯度 ZRPro 二代 | 双真彩智慧大屏<br>[云顶微魔方 2.0](#云顶微魔方)<br>[无极双热风](#无极双热风) 2.0<br>超凡大师中西菜谱 | 新装修、重度做饭、希望买新不买旧 | 新品溢价概率更高，价格要等活动 |
 | 凯度 TRPro | [云顶微魔方](#云顶微魔方)<br>19 英寸画境大彩屏<br>[无极双热风](#无极双热风) 2.0<br>[龙盾陶瓷防护](#龙盾陶瓷防护) | 喜欢大屏菜谱/交互，重视视觉体验 | 相比 ZRPro 二代，产品代际和功能叙事略弱 |
 | 凯度 GRPro | 微魔方复合烹饪<br>1100W 变频微波<br>9 大烘烤模式<br>13.6 英寸宽幅晶彩屏 | 预算敏感，但仍想要 52L 嵌入式微蒸烤 | 老款定位，内腔防护、屏幕、交互不如新款高配 |
-| 美的 R6 Pro/GR6 Pro | [灵眸 AI 智慧烹饪系统](#灵眸-ai-智慧烹饪系统)<br>[M-Climate 商用级烘烤系统](#m-climate-商用级烘烤系统)<br>55L<br>搪瓷内腔<br>微蒸烤炸炖五合一[@13](https://www.midea.cn/154/1000000000400742805488.html) | 偏好美的体系，重视 AI 熟度识别、控湿烘烤和过程可视化 | 微波输出功率 800W，基础功率参数和 R6S 接近，高配价值主要在智能/控湿 |
-| 美的 R6S/GR6S | [知味 2.0](#知味-20)<br>55L<br>搪瓷内腔<br>[石墨烯涡轮热风](#石墨烯涡轮热风)<br>温湿智控<br>微蒸烤炸炖五合一[@11](https://www.midea.cn/154/10000000004007421105142.html) | 偏好美的售后体系、想要 55L 大容量、希望官方参数更完整 | 微波输出功率 800W，低于凯度三款 1100W |
+| 美的 R6 Pro/GR6 Pro | [灵眸 AI 智慧烹饪系统](#灵眸-ai-智慧烹饪系统)<br>[M-Climate 商用级烘烤系统](#m-climate-商用级烘烤系统)<br>55L<br>搪瓷内腔<br>微蒸烤炸炖五合一[@13](https://www.midea.cn/154/1000000000400742805488.html) | 偏好美的体系，重视 AI 熟度识别、控湿烘烤和过程可视化 | 微波输出功率 800W，高配价值主要在智能/控湿 |
+| 美的 R6S/GR6S（2025 款 55L） | [知味 2.0](#知味-20)<br>55L<br>搪瓷内腔<br>[石墨烯涡轮热风](#石墨烯涡轮热风)<br>温湿智控<br>微蒸烤炸炖五合一[@11](https://www.midea.cn/154/10000000004007421105142.html) | 偏好美的售后体系、想要 55L 大容量、希望官方参数更完整 | 微波输出功率 800W，低于凯度三款 1100W |
+| 美的 R6S 二代/GR6S 二代 | 60L[@45](https://product.suning.com/0030000470/12447212275.html)<br>1150W 旺火微波[@46](https://www.ithome.com/0/951/671.htm)<br>2600W [鼎沸瞬透蒸汽系统](#知味-20)[@46](https://www.ithome.com/0/951/671.htm)<br>0.2 秒瞬热涡轮大热风[@45](https://product.suning.com/0030000470/12447212275.html)[@46](https://www.ithome.com/0/951/671.htm) | 想买美的新一代偏中式烹饪取向机型，关注蒸和旺火微波升级 | 目前公开资料以渠道页/新品稿为主，官方说明书和安装参数待补 |
 
 ## 参数对比
 
-| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S |
-| --- | --- | --- | --- | --- | --- |
-| 图片 | ![凯度 ZRPro 二代](./assets/kaidu-zrpro2.jpg)[@2](https://www.casdon.com.cn/Integratedmachine/57821.html) | ![凯度 TRPro](./assets/kaidu-trpro.jpg)[@3](https://www.casdon.com.cn/Integratedmachine/57759.html) | ![凯度 GRPro](./assets/kaidu-grpro.jpg)[@4](https://www.casdon.com.cn/Integratedmachine/56094.html) | ![美的 R6 Pro/GR6 Pro](./assets/midea-r6pro.png)[@13](https://www.midea.cn/154/1000000000400742805488.html) | ![美的 R6S/GR6S](./assets/midea-r6s.png)[@11](https://www.midea.cn/154/10000000004007421105142.html) |
-| 产品名称 | ZRPRO 2[@1](https://www.casdon.com.cn/Integratedmachine/) | TRpro[@1](https://www.casdon.com.cn/Integratedmachine/) | GR Pro[@1](https://www.casdon.com.cn/Integratedmachine/) | GR6 Pro[@13](https://www.midea.cn/154/1000000000400742805488.html)[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | GR6S[@11](https://www.midea.cn/154/10000000004007421105142.html)[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 产品型号 | SR52FW1-ZR Pro[@15](https://www.suning.com/sellers/12424738484.html) | SR52FDF24-TR Pro[@7](https://www.vsbuys.com/231353.html) | SR52BW1-GR Pro[@16](https://product.suning.com/0000000000/12417213192.html) | TR850E-TSBC00[@13](https://www.midea.cn/154/1000000000400742805488.html) | TR850E-TSBC00[@11](https://www.midea.cn/154/10000000004007421105142.html) |
-| 上市时间 | 2026-03-30（公开选购资料日期）[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 2025-04-16（发布会公开发布时间）[@25](https://finance.sina.com.cn/tech/roll/2025-04-18/doc-inetquyt2354153.shtml) | 2023-11-28（公开资料日期）[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 2024-04[@26](https://www.suning.com/itemcanshu/0000000000/12445540614.html) | 2025-02[@27](https://www.suning.com/itemcanshu/0000000000/000000012447212275.html) |
-| 产品形态 | 嵌入式微蒸烤炸一体机[@1](https://www.casdon.com.cn/Integratedmachine/) | 嵌入式微蒸烤一体机/微蒸烤超凡大师[@1](https://www.casdon.com.cn/Integratedmachine/) | 嵌入式微蒸烤一体机[@1](https://www.casdon.com.cn/Integratedmachine/) | 嵌入式微蒸烤一体机，微蒸烤炸炖五合一[@13](https://www.midea.cn/154/1000000000400742805488.html) | 嵌入式微蒸烤一体机，微蒸烤炸炖五合一[@11](https://www.midea.cn/154/10000000004007421105142.html) |
-| 容量 | 官网产品筛选页属于 52L/58L 等容量池，详情图需下单前复核[@1](https://www.casdon.com.cn/Integratedmachine/) | 52L[@7](https://www.vsbuys.com/231353.html) | 52L[@7](https://www.vsbuys.com/231353.html) | 55L[@13](https://www.midea.cn/154/1000000000400742805488.html) | 55L[@11](https://www.midea.cn/154/10000000004007421105142.html) |
-| 屏幕/交互 | 11.26 英寸 + 4.3 英寸双真彩智慧大屏[@1](https://www.casdon.com.cn/Integratedmachine/) | 19 英寸画境大彩屏[@1](https://www.casdon.com.cn/Integratedmachine/) | 13.6 英寸宽幅晶彩屏[@1](https://www.casdon.com.cn/Integratedmachine/) | LCD；旋钮+按键；[灵眸 AI 智慧烹饪系统](#灵眸-ai-智慧烹饪系统)[@13](https://www.midea.cn/154/1000000000400742805488.html) | 🔴 N/A |
-| 内腔材质/防护层 | [龙盾陶瓷防护](#龙盾陶瓷防护)[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | [龙盾陶瓷防护](#龙盾陶瓷防护)[@1](https://www.casdon.com.cn/Integratedmachine/) | 凝光陶瓷防护层[@9](https://www.jiaju82.com/news-view-id-858275.html) | 搪瓷内腔[@13](https://www.midea.cn/154/1000000000400742805488.html) | 搪瓷内腔[@11](https://www.midea.cn/154/10000000004007421105142.html) |
-| 功能覆盖 | 微、蒸、烤、炸、炖、炒、焗等七大模式[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 微蒸烤为主[@1](https://www.casdon.com.cn/Integratedmachine/) | 微、蒸、烤、炸、炖五合一[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 微、蒸、烤、炸、炖五合一[@13](https://www.midea.cn/154/1000000000400742805488.html) | 微、蒸、烤、炸、炖五合一[@11](https://www.midea.cn/154/10000000004007421105142.html) |
-| 安装电源 | 下单前复核 | 16A[@7](https://www.vsbuys.com/231353.html) | 16A，线长约 1.2m[@7](https://www.vsbuys.com/231353.html) | 16A 三角插座[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 16A 三角插座[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 开孔尺寸 | 下单前复核 | 下单前复核 | 560 x 450 x 540mm[@7](https://www.vsbuys.com/231353.html) | 立柜 560 x 550 x 450mm；地柜 560 x 550 x 460mm[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 立柜 560 x 550 x 450mm；地柜 560 x 550 x 460mm[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
+| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S（2025 款 55L） | 美的 R6S 二代/GR6S 二代 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 图片 | ![凯度 ZRPro 二代](./assets/kaidu-zrpro2.jpg)[@2](https://www.casdon.com.cn/Integratedmachine/57821.html) | ![凯度 TRPro](./assets/kaidu-trpro.jpg)[@3](https://www.casdon.com.cn/Integratedmachine/57759.html) | ![凯度 GRPro](./assets/kaidu-grpro.jpg)[@4](https://www.casdon.com.cn/Integratedmachine/56094.html) | ![美的 R6 Pro/GR6 Pro](./assets/midea-r6pro.png)[@13](https://www.midea.cn/154/1000000000400742805488.html) | ![美的 R6S/GR6S](./assets/midea-r6s.png)[@11](https://www.midea.cn/154/10000000004007421105142.html) | 🔴 N/A |
+| 产品名称 | ZRPRO 2[@1](https://www.casdon.com.cn/Integratedmachine/) | TRpro[@1](https://www.casdon.com.cn/Integratedmachine/) | GR Pro[@1](https://www.casdon.com.cn/Integratedmachine/) | GR6 Pro[@13](https://www.midea.cn/154/1000000000400742805488.html)[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | GR6S[@11](https://www.midea.cn/154/10000000004007421105142.html)[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | GR6S 二代[@45](https://product.suning.com/0030000470/12447212275.html)[@46](https://www.ithome.com/0/951/671.htm) |
+| 产品型号 | SR52FW1-ZR Pro[@15](https://www.suning.com/sellers/12424738484.html) | SR52FDF24-TR Pro[@7](https://www.vsbuys.com/231353.html) | SR52BW1-GR Pro[@16](https://product.suning.com/0000000000/12417213192.html) | TR850E-TSBC00[@13](https://www.midea.cn/154/1000000000400742805488.html) | TR850E-TSBC00[@11](https://www.midea.cn/154/10000000004007421105142.html) | GR6S 二代（渠道命名）[@42](https://item.jd.com/100331751016.html)[@45](https://product.suning.com/0030000470/12447212275.html) |
+| 上市时间 | 2026-03-30（公开选购资料日期）[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 2025-04-16（发布会公开发布时间）[@25](https://finance.sina.com.cn/tech/roll/2025-04-18/doc-inetquyt2354153.shtml) | 2023-11-28（公开资料日期）[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 2024-04[@26](https://www.suning.com/itemcanshu/0000000000/12445540614.html) | 2025-02[@27](https://www.suning.com/itemcanshu/0000000000/000000012447212275.html) | 2026-05-18（公开新品稿日期）[@46](https://www.ithome.com/0/951/671.htm) |
+| 产品形态 | 嵌入式微蒸烤炸一体机[@1](https://www.casdon.com.cn/Integratedmachine/) | 嵌入式微蒸烤一体机/微蒸烤超凡大师[@1](https://www.casdon.com.cn/Integratedmachine/) | 嵌入式微蒸烤一体机[@1](https://www.casdon.com.cn/Integratedmachine/) | 嵌入式微蒸烤一体机，微蒸烤炸炖五合一[@13](https://www.midea.cn/154/1000000000400742805488.html) | 嵌入式微蒸烤一体机，微蒸烤炸炖五合一[@11](https://www.midea.cn/154/10000000004007421105142.html) | 嵌入式微蒸烤炸炖五合一体机[@45](https://product.suning.com/0030000470/12447212275.html) |
+| 容量 | 官网产品筛选页属于 52L/58L 等容量池，详情图需下单前复核[@1](https://www.casdon.com.cn/Integratedmachine/) | 52L[@7](https://www.vsbuys.com/231353.html) | 52L[@7](https://www.vsbuys.com/231353.html) | 55L[@13](https://www.midea.cn/154/1000000000400742805488.html) | 55L[@11](https://www.midea.cn/154/10000000004007421105142.html) | 60L[@45](https://product.suning.com/0030000470/12447212275.html) |
+| 屏幕/交互 | 11.26 英寸 + 4.3 英寸双真彩智慧大屏[@1](https://www.casdon.com.cn/Integratedmachine/) | 19 英寸画境大彩屏[@1](https://www.casdon.com.cn/Integratedmachine/) | 13.6 英寸宽幅晶彩屏[@1](https://www.casdon.com.cn/Integratedmachine/) | LCD；旋钮+按键；[灵眸 AI 智慧烹饪系统](#灵眸-ai-智慧烹饪系统)[@13](https://www.midea.cn/154/1000000000400742805488.html) | 🔴 N/A | 双彩屏 + 物理旋钮；APP 接入 Deepseek 大模型[@46](https://www.ithome.com/0/951/671.htm) |
+| 内腔材质/防护层 | [龙盾陶瓷防护](#龙盾陶瓷防护)[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | [龙盾陶瓷防护](#龙盾陶瓷防护)[@1](https://www.casdon.com.cn/Integratedmachine/) | 凝光陶瓷防护层[@9](https://www.jiaju82.com/news-view-id-858275.html) | 搪瓷内腔[@13](https://www.midea.cn/154/1000000000400742805488.html) | 搪瓷内腔[@11](https://www.midea.cn/154/10000000004007421105142.html) | 🔴 N/A |
+| 功能覆盖 | 微、蒸、烤、炸、炖、炒、焗等七大模式[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 微蒸烤为主[@1](https://www.casdon.com.cn/Integratedmachine/) | 微、蒸、烤、炸、炖五合一[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 微、蒸、烤、炸、炖五合一[@13](https://www.midea.cn/154/1000000000400742805488.html) | 微、蒸、烤、炸、炖五合一[@11](https://www.midea.cn/154/10000000004007421105142.html) | 微、蒸、烤、炸、炖五合一；公开新品稿另提到焖、焗、炒等菜单口径[@45](https://product.suning.com/0030000470/12447212275.html)[@46](https://www.ithome.com/0/951/671.htm) |
+| 安装电源 | 下单前复核 | 16A[@7](https://www.vsbuys.com/231353.html) | 16A，线长约 1.2m[@7](https://www.vsbuys.com/231353.html) | 16A 三角插座[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 16A 三角插座[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 🔴 N/A |
+| 开孔尺寸 | 下单前复核 | 下单前复核 | 560 x 450 x 540mm[@7](https://www.vsbuys.com/231353.html) | 立柜 560 x 550 x 450mm；地柜 560 x 550 x 460mm[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 立柜 560 x 550 x 450mm；地柜 560 x 550 x 460mm[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 🔴 N/A |
 
 ### 微波参数
 
-| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S |
-| --- | --- | --- | --- | --- | --- |
-| 微波输出功率 | 1100W[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 1100W[@7](https://www.vsbuys.com/231353.html) | 1100W[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 800W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 800W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 微波输入功率 | 🔴 N/A | 1900W[@7](https://www.vsbuys.com/231353.html) | 🔴 N/A | 1800W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 1800W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 微波系统命名 | [云顶微魔方 2.0](#云顶微魔方)[@1](https://www.casdon.com.cn/Integratedmachine/) | [云顶微魔方](#云顶微魔方)[@1](https://www.casdon.com.cn/Integratedmachine/) | 微魔方复合烹饪[@1](https://www.casdon.com.cn/Integratedmachine/) | 🔴 N/A | 🔴 N/A |
+| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S（2025 款 55L） | 美的 R6S 二代/GR6S 二代 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 微波输出功率 | 1100W[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 1100W[@7](https://www.vsbuys.com/231353.html) | 1100W[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 800W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 800W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 1150W[@46](https://www.ithome.com/0/951/671.htm) |
+| 微波输入功率 | 🔴 N/A | 1900W[@7](https://www.vsbuys.com/231353.html) | 🔴 N/A | 1800W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 1800W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 🔴 N/A |
+| 微波系统命名 | [云顶微魔方 2.0](#云顶微魔方)[@1](https://www.casdon.com.cn/Integratedmachine/) | [云顶微魔方](#云顶微魔方)[@1](https://www.casdon.com.cn/Integratedmachine/) | 微魔方复合烹饪[@1](https://www.casdon.com.cn/Integratedmachine/) | 🔴 N/A | 🔴 N/A | 旺火微波[@46](https://www.ithome.com/0/951/671.htm) |
 
 ### 烘烤参数
 
-| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S |
-| --- | --- | --- | --- | --- | --- |
-| 热风系统 | [无极双热风](#无极双热风) 2.0[@1](https://www.casdon.com.cn/Integratedmachine/) | [无极双热风](#无极双热风) 2.0[@1](https://www.casdon.com.cn/Integratedmachine/) | 上下背烤管 + 双热风[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | [M-Climate 商用级烘烤系统](#m-climate-商用级烘烤系统)；涡轮大热风[@13](https://www.midea.cn/154/1000000000400742805488.html) | [石墨烯涡轮热风](#石墨烯涡轮热风)[@11](https://www.midea.cn/154/10000000004007421105142.html) |
-| 热风对流功率 | 🔴 N/A | 🔴 N/A | 🔴 N/A | 1550W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 1550W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 烘烤模式 | 🔴 N/A | 🔴 N/A | 9 大烘烤模式[@1](https://www.casdon.com.cn/Integratedmachine/) | 上下管独立控温；温湿智控；高速控湿空气炸[@13](https://www.midea.cn/154/1000000000400742805488.html) | 🔴 N/A |
-| 烘烤功率 | 🔴 N/A | 🔴 N/A | 🔴 N/A | 2000W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 2000W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 最大/额定输入功率 | 3000W[@7](https://www.vsbuys.com/231353.html) | 3000W[@7](https://www.vsbuys.com/231353.html) | 3000W[@7](https://www.vsbuys.com/231353.html) | 3200W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 3200W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 空炸输入功率 | 2000W[@7](https://www.vsbuys.com/231353.html) | 2000W[@7](https://www.vsbuys.com/231353.html) | 🔴 N/A | 🔴 N/A | 🔴 N/A |
+| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S（2025 款 55L） | 美的 R6S 二代/GR6S 二代 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 热风系统 | [无极双热风](#无极双热风) 2.0[@1](https://www.casdon.com.cn/Integratedmachine/) | [无极双热风](#无极双热风) 2.0[@1](https://www.casdon.com.cn/Integratedmachine/) | 上下背烤管 + 双热风[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | [M-Climate 商用级烘烤系统](#m-climate-商用级烘烤系统)；涡轮大热风[@13](https://www.midea.cn/154/1000000000400742805488.html) | [石墨烯涡轮热风](#石墨烯涡轮热风)[@11](https://www.midea.cn/154/10000000004007421105142.html) | 0.2 秒瞬热涡轮大热风[@45](https://product.suning.com/0030000470/12447212275.html)[@46](https://www.ithome.com/0/951/671.htm) |
+| 热风对流功率 | 🔴 N/A | 🔴 N/A | 🔴 N/A | 1550W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 1550W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 🔴 N/A |
+| 烘烤模式 | 🔴 N/A | 🔴 N/A | 9 大烘烤模式[@1](https://www.casdon.com.cn/Integratedmachine/) | 上下管独立控温；温湿智控；高速控湿空气炸[@13](https://www.midea.cn/154/1000000000400742805488.html) | 🔴 N/A | 智能排湿；轻脂烤/猛火烤炸等菜单口径[@46](https://www.ithome.com/0/951/671.htm) |
+| 烘烤功率 | 🔴 N/A | 🔴 N/A | 🔴 N/A | 2000W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 2000W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 🔴 N/A |
+| 最大/额定输入功率 | 3000W[@7](https://www.vsbuys.com/231353.html) | 3000W[@7](https://www.vsbuys.com/231353.html) | 3000W[@7](https://www.vsbuys.com/231353.html) | 3200W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 3200W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 🔴 N/A |
+| 空炸输入功率 | 2000W[@7](https://www.vsbuys.com/231353.html) | 2000W[@7](https://www.vsbuys.com/231353.html) | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A |
 
 ### 蒸汽参数
 
-| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S |
-| --- | --- | --- | --- | --- | --- |
-| 蒸汽功率 | 2700W[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 2700W[@7](https://www.vsbuys.com/231353.html) | 2700W[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 1500W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 1500W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) |
-| 蒸汽形式 | [双直喷蒸汽](#双直喷蒸汽)[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | [双直喷蒸汽](#双直喷蒸汽)[@7](https://www.vsbuys.com/231353.html) | [双直喷蒸汽](#双直喷蒸汽)[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 专利杯水鲜蒸，蒸汽续航 >100min[@13](https://www.midea.cn/154/1000000000400742805488.html) | 🔴 N/A |
-| 水箱容量 | 🔴 N/A | 1.3L[@7](https://www.vsbuys.com/231353.html) | 🔴 N/A | 🔴 N/A | 🔴 N/A |
+| 产品 | 凯度 ZRPro 二代 | 凯度 TRPro | 凯度 GRPro | 美的 R6 Pro/GR6 Pro | 美的 R6S/GR6S（2025 款 55L） | 美的 R6S 二代/GR6S 二代 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 蒸汽功率 | 2700W[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | 2700W[@7](https://www.vsbuys.com/231353.html) | 2700W[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 1500W[@14](https://dsdcp.smartmidea.net/mcsp/prod/20240822/6bd5a44b6af04d24aded5e4778185915.pdf) | 1500W[@12](https://dsdcp.smartmidea.net/mcsp/prod/20250214/f4e226824f9242159a816d4d593522be.pdf) | 2600W[@46](https://www.ithome.com/0/951/671.htm) |
+| 蒸汽形式 | [双直喷蒸汽](#双直喷蒸汽)[@5](https://m.tech.china.com/hea/articles/20260330/202603301835979.html) | [双直喷蒸汽](#双直喷蒸汽)[@7](https://www.vsbuys.com/231353.html) | [双直喷蒸汽](#双直喷蒸汽)[@6](https://finance.sina.com.cn/tech/roll/2023-11-28/doc-imzwcxcu4890484.shtml) | 专利杯水鲜蒸，蒸汽续航 >100min[@13](https://www.midea.cn/154/1000000000400742805488.html) | 🔴 N/A | 鼎沸瞬透蒸汽系统；四段分区加热口径[@46](https://www.ithome.com/0/951/671.htm) |
+| 水箱容量 | 🔴 N/A | 1.3L[@7](https://www.vsbuys.com/231353.html) | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A |
 
-说明：参数表中的“🔴 N/A”表示本次公开资料未找到明确列项，不等于实物一定没有；容量、开孔尺寸、活动价这类强依赖销售页面和安装图的项目，下单前必须以官方客服/商品详情页为准。ZRPro 二代为 2026 年重点新品，公开文字资料更多强调卖点，完整安装参数常在详情图中。
+说明：参数表中的“🔴 N/A”表示本次公开资料未找到明确列项，不等于实物一定没有；容量、开孔尺寸、活动价这类强依赖销售页面和安装图的项目，下单前必须以官方客服/商品详情页为准。ZRPro 二代和 R6S 二代都属于 2026 年新品口径，其中 R6S 二代目前主要来自渠道页与新品稿，完整说明书、安装参数和内腔材质仍待补。
 
-功率口径要分清：**微波输出功率**代表实际微波加热能力；**微波输入功率**更接近用电负载；**蒸汽功率**指蒸汽发生能力；**最大/额定输入功率、空炸输入功率**用于判断插座、线路和空气开关冗余。五款都建议按 16A 插座和独立回路预留，不要按普通 10A 小厨电处理。
+功率口径要分清：**微波输出功率**代表实际微波加热能力；**微波输入功率**更接近用电负载；**蒸汽功率**指蒸汽发生能力；**最大/额定输入功率、空炸输入功率**用于判断插座、线路和空气开关冗余。六款都建议按 16A 插座和独立回路预留，不要按普通 10A 小厨电处理。
 
 ## 技术对比
 
@@ -82,7 +83,7 @@
 
 ## 下单前复核清单
 
-1. **具体型号**：凯度确认 ZRPro 二代/TRPro/GRPro 的 SKU；美的确认是否为 R6 Pro/GR6 Pro、R6S/GR6S，以及产品型号 GR6 Pro、GR6S 或 TR850E-TSBC00。
+1. **具体型号**：凯度确认 ZRPro 二代/TRPro/GRPro 的 SKU；美的确认是否为 R6 Pro/GR6 Pro、R6S/GR6S（2025 款 55L）、R6S 二代/GR6S 二代，以及产品型号 GR6 Pro、GR6S、GR6S 二代或其他内部编码。
 2. **橱柜开孔尺寸**：让商家提供对应型号的安装图，确认宽、高、深和前置散热要求。
 3. **电源**：优先预留 16A 插座/独立回路，确认插座位置不会被机器顶住。
 4. **容量**：确认具体 SKU 是 52L、55L 还是其他容量，不要只看系列名。
@@ -122,14 +123,14 @@
 
 它的工作思路可以拆成两部分：一是“石墨烯”作为发热或导热相关材料卖点，强调升温和热传导效率；二是“涡轮热风”通过风机把热空气在腔体内快速循环，让食材表面持续接触热空气。对微蒸烤一体机来说，这类系统主要服务于烘烤、空气炸、复热上色等场景，目标是提升升温速度、热量覆盖和表面脱水上色效率。
 
-选购时不要只看“石墨烯”三个字。真正影响烘烤结果的仍然是热风对流功率、烤管/发热结构、风道设计、腔体容量、温控算法和实测上色均匀性。美的 R6S/GR6S 官方商品页把[石墨烯涡轮热风](#石墨烯涡轮热风)作为核心卖点，官方说明书列出热风对流功率 1550W；这说明它有明确的热风对流参数，但不能单独推出一定强于凯度[无极双热风](#无极双热风) 2.0。
+选购时不要只看“石墨烯”三个字。真正影响烘烤结果的仍然是热风对流功率、烤管/发热结构、风道设计、腔体容量、温控算法和实测上色均匀性。美的 R6S/GR6S（2025 款 55L）官方商品页把[石墨烯涡轮热风](#石墨烯涡轮热风)作为核心卖点，官方说明书列出热风对流功率 1550W；R6S 二代当前渠道页和新品稿又升级为“0.2 秒瞬热涡轮大热风”口径[@45](https://product.suning.com/0030000470/12447212275.html)[@46](https://www.ithome.com/0/951/671.htm)。这说明美的在同系列不同代际里持续强调大热风路线，但不能单独推出一定强于凯度[无极双热风](#无极双热风) 2.0。
 
 ### 知味 2.0
 
 > [!NOTE]
 > 可以把知味 2.0 理解成美的给这代微蒸烤一体机打的一套“家用智能烹饪体验”产品名。
 
-它的工作思路不是单独指某一个加热部件，而是把菜单系统、温湿控制、热风烘烤、蒸烤组合和交互体验打包成一代产品方案来命名。落到 R6S/GR6S 这类机型上，公开资料里和它一起出现的通常是 55L 容量、[石墨烯涡轮热风](#石墨烯涡轮热风)、温湿智控、微蒸烤炸炖五合一等整机卖点[@11](https://www.midea.cn/154/10000000004007421105142.html)。
+它的工作思路不是单独指某一个加热部件，而是把菜单系统、温湿控制、热风烘烤、蒸烤组合和交互体验打包成一代产品方案来命名。落到 R6S/GR6S（2025 款 55L）这类机型上，公开资料里和它一起出现的通常是 55L 容量、[石墨烯涡轮热风](#石墨烯涡轮热风)、温湿智控、微蒸烤炸炖五合一等整机卖点[@11](https://www.midea.cn/154/10000000004007421105142.html)。到 R6S 二代，公开口径则进一步强调 60L、1150W 旺火微波、2600W 鼎沸瞬透蒸汽系统和双彩屏[@45](https://product.suning.com/0030000470/12447212275.html)[@46](https://www.ithome.com/0/951/671.htm)。
 
 选购时不要把[知味 2.0](#知味-20)理解成一个可独立对比的硬件参数。它更像系列化命名，真正该对比的仍然是微波输出功率、蒸汽功率、热风对流功率、内腔材质、容量和安装参数。
 
@@ -138,7 +139,7 @@
 > [!NOTE]
 > 可以把灵眸 AI 智慧烹饪系统理解成用摄像头/传感器和算法辅助识别食材、判断熟度并记录烹饪过程。
 
-它的工作思路是把食材识别、熟度管理、实况直播、过程录制等能力放进烹饪流程里，让机器不只按固定时间和温度运行，而是尝试结合画面、温度、湿度或算法判断来调整烹饪。美的 R6 Pro/GR6 Pro 官方商品页把食材识别、熟度管理、实况直播、过程录制列为核心卖点[@13](https://www.midea.cn/154/1000000000400742805488.html)，因此它和 R6S 的差异重点不是微波/蒸汽功率，而是智能交互和烹饪过程管理。
+它的工作思路是把食材识别、熟度管理、实况直播、过程录制等能力放进烹饪流程里，让机器不只按固定时间和温度运行，而是尝试结合画面、温度、湿度或算法判断来调整烹饪。美的 R6 Pro/GR6 Pro 官方商品页把食材识别、熟度管理、实况直播、过程录制列为核心卖点[@13](https://www.midea.cn/154/1000000000400742805488.html)，因此它和 R6S 系列的差异重点不是单一微波/蒸汽功率，而是智能交互和烹饪过程管理。
 
 选购时要把它当作“降低操作门槛”的功能，而不是保证每道菜都自动完美的功能。真正影响体验的是识别准确率、菜单覆盖、是否常做对应菜品、摄像头清洁、联网/App 稳定性，以及家里老人是否愿意使用这些智能功能。
 
@@ -149,7 +150,7 @@
 
 它的工作思路是把自研风道排湿、涡轮大热风、高速控湿空气炸、上下管独立控温、双探头测温和 PID 智能控温算法组合起来，让烘烤过程不只关注温度，还关注湿度、排湿和热风循环。美的 R6 Pro/GR6 Pro 官方商品页把它描述为“温湿智控”和“商用级控湿烘烤”，并强调涡轮大热风、上下管独立控温和双探头测温[@13](https://www.midea.cn/154/1000000000400742805488.html)。
 
-选购上，[M-Climate 商用级烘烤系统](#m-climate-商用级烘烤系统)主要对烘焙、烤肉、空气炸、需要外脆内嫩的食物有意义。它不能直接等同于火力更大，因为说明书里 R6 Pro 的热风对流功率、烘烤功率、额定输入功率与 R6S 接近；它更像是把控湿、风道、测温和算法做成高配体验。
+选购上，[M-Climate 商用级烘烤系统](#m-climate-商用级烘烤系统)主要对烘焙、烤肉、空气炸、需要外脆内嫩的食物有意义。它不能直接等同于火力更大，因为说明书里 R6 Pro 的热风对流功率、烘烤功率、额定输入功率与 R6S/GR6S（2025 款 55L）接近；它更像是把控湿、风道、测温和算法做成高配体验。
 
 ### 无极双热风
 
@@ -183,9 +184,10 @@
 | 凯度 TRPro | 6939.9 元[@23](https://www.smzdm.com/p/173044800/) | 2026-05-08 | 6939.9 元[@23](https://www.smzdm.com/p/173044800/) | 2026-05-08 | 🔴 N/A | 🔴 N/A |
 | 凯度 GRPro | 3915.39 元[@20](https://www.smzdm.com/p/160792218/) | 2025-10-28 | 🔴 N/A | 🔴 N/A | 3915.39 元[@20](https://www.smzdm.com/p/160792218/) | 2025-10-28 |
 | 美的 R6 Pro/GR6 Pro | 4770.33 元[@24](https://www.smzdm.com/p/157958321/) | 2025-09-17 | 5598.9 元[@44](https://www.smzdm.com/p/170923053/) | 2026-03-25 | 4770.33 元[@24](https://www.smzdm.com/p/157958321/) | 2025-09-17 |
-| 美的 R6S/GR6S | 4552 元[@21](https://www.smzdm.com/p/150321314/) | 2025-06-09 | 🔴 N/A | 🔴 N/A | 4552 元[@21](https://www.smzdm.com/p/150321314/) | 2025-06-09 |
+| 美的 R6S/GR6S（2025 款 55L） | 4552 元[@21](https://www.smzdm.com/p/150321314/) | 2025-06-09 | 🔴 N/A | 🔴 N/A | 4552 元[@21](https://www.smzdm.com/p/150321314/) | 2025-06-09 |
+| 美的 R6S 二代/GR6S 二代 | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A |
 
-说明：今年低价按 **2026-01-01 至 2026-05-08** 统计，去年低价按 **2025-01-01 至 2025-12-31** 统计。SMZDM 价格样本只采用 `https://www.smzdm.com/p/<id>/` 爆料详情页；搜索页、排行榜、百科商品页、站内商品跳转页和 `go.smzdm.com` 链接只作为发现线索，不写入价格行。凯度 ZRPro 二代的 5620.11 元样本来自登录态下按 `SR58FDF25-ZRPro` 精确搜索命中的爆料页；本次补查对 `SR52BW1-GRPro`、`美的 R6 Pro/GR6 Pro 微蒸烤`、`美的 知味2.0 GR6S 55L`、`凯度 ZRPro 二代 SR58FDF25 2025`、`凯度 TRPro SR52FDF24 2025` 做了登录态站内搜索，没有已验证直接爆料页的年份列仍标为 `🔴 N/A`，不从搜索页、商品页或二代/异代 SKU 补价。下单前仍需向商家确认 SKU、国补地区和券后到手价。
+说明：今年低价按 **2026-01-01 至 2026-05-08** 统计，去年低价按 **2025-01-01 至 2025-12-31** 统计。SMZDM 价格样本只采用 `https://www.smzdm.com/p/<id>/` 爆料详情页；搜索页、排行榜、百科商品页、站内商品跳转页和 `go.smzdm.com` 链接只作为发现线索，不写入价格行。凯度 ZRPro 二代的 5620.11 元样本来自登录态下按 `SR58FDF25-ZRPro` 精确搜索命中的爆料页；本次补查对 `SR52BW1-GRPro`、`美的 R6 Pro/GR6 Pro 微蒸烤`、`美的 知味2.0 GR6S 55L`、`美的 知味感 R6S 二代/GR6S 二代`、`凯度 ZRPro 二代 SR58FDF25 2025`、`凯度 TRPro SR52FDF24 2025` 做了登录态站内搜索，没有已验证直接爆料页的年份列仍标为 `🔴 N/A`，不从搜索页、商品页或二代/异代 SKU 补价。下单前仍需向商家确认 SKU、国补地区和券后到手价。
 
 ### 淘天（淘宝+天猫）
 
@@ -195,9 +197,10 @@
 | 凯度 TRPro | casdon凯度旗舰店 | 9999 元 | 5923.65 元 | 🔴 N/A | 5499 元 | 6939.9 元 | 2026-05-08 |
 | 凯度 GRPro | casdon凯度旗舰店 | 8999 元 | 4598.5 元 | 🔴 N/A | 4599 元 | 3915.39 元 | 2026-05-08 |
 | 美的 R6 Pro/GR6 Pro | 美的微蒸烤旗舰店 | 10999 元 | 6799 元 | 🔴 N/A | 6299 元 | 4770.33 元 | 2026-05-08 |
-| 美的 R6S/GR6S | 美的官方旗舰店 | 9999 元 | 6399 元 | 🔴 N/A | 5899 元 | 4552 元 | 2026-05-08 |
+| 美的 R6S/GR6S（2025 款 55L） | 美的官方旗舰店 | 9999 元 | 6399 元 | 🔴 N/A | 5899 元 | 4552 元 | 2026-05-08 |
+| 美的 R6S 二代/GR6S 二代 | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A | 🔴 N/A |
 
-淘宝/天猫价格按 2026-05-08 登录态检索，优先取品牌/官方旗舰店；普通商品原价取页面“优惠前”，券后价取页面“券后”；若页面明确为预售商品，则只在预售价列记录预售价格，不再重复写入原价或券后价。预估到手价只采用商品图/详情图经 rapidocr OCR 后可清晰映射到当前 SKU 的价格，其中凯度三款为 618 活动到手价或预估最低到手价口径，美的两款为咨询客服后返或限时优惠口径；这些价格不等于下单页实付保证价。淘天价格受账号、地区、国补、平台券、店铺券、库存、客服返现和 SKU 选择影响。凯度 GRPro 天猫详情页以型号 `SR52BW1-GR Pro` 映射，但页面容量显示 58L，与其他资料的 52L 口径不一致，下单前应向客服复核具体 SKU。
+淘宝/天猫价格按 2026-05-08 登录态检索，优先取品牌/官方旗舰店；普通商品原价取页面“优惠前”，券后价取页面“券后”；若页面明确为预售商品，则只在预售价列记录预售价格，不再重复写入原价或券后价。预估到手价只采用商品图/详情图经 rapidocr OCR 后可清晰映射到当前 SKU 的价格，其中凯度三款为 618 活动到手价或预估最低到手价口径，美的 2025 款 R6S 与 R6 Pro 为咨询客服后返或限时优惠口径，R6S 二代暂无已复核淘天样本；这些价格不等于下单页实付保证价。淘天价格受账号、地区、国补、平台券、店铺券、库存、客服返现和 SKU 选择影响。凯度 GRPro 天猫详情页以型号 `SR52BW1-GR Pro` 映射，但页面容量显示 58L，与其他资料的 52L 口径不一致，下单前应向客服复核具体 SKU。
 
 ### 京东
 
@@ -211,10 +214,10 @@
 | 凯度 GRPro | 凯度官方旗舰店 | 8299 元 | 6600.93 元 | 🔴 N/A | 4599 元 | 3915.39 元 | 2026-05-08 |
 | 美的 R6 Pro/GR6 Pro | 美的京东自营旗舰店 | 9999 元 | 8759 元 | 🔴 N/A | 6299 元 | 4770.33 元 | 2026-05-08 |
 | 美的 R6 Pro/GR6 Pro | 美的集团官方旗舰店 | 8099 元 | 6866.6 元 | 🔴 N/A | 6299 元 | 4770.33 元 | 2026-05-08 |
-| 美的 R6S/GR6S | 美的京东自营旗舰店 | 8999 元 | 8499 元 | 🔴 N/A | 6599 元 | 4552 元 | 2026-05-08 |
-| 美的 R6S/GR6S | 美的集团官方旗舰店 | 8699 元 | 7764.2 元 | 🔴 N/A | 5699 元 | 4552 元 | 2026-05-08 |
+| 美的 R6S 二代/GR6S 二代 | 美的京东自营旗舰店 | 8999 元[@42](https://item.jd.com/100331751016.html) | 8499 元[@42](https://item.jd.com/100331751016.html) | 🔴 N/A | 6599 元[@42](https://item.jd.com/100331751016.html) | 🔴 N/A | 2026-05-08 |
+| 美的 R6S/GR6S（2025 款 55L） | 美的集团官方旗舰店 | 8699 元 | 7764.2 元 | 🔴 N/A | 5699 元 | 4552 元 | 2026-05-08 |
 
-京东价格按 2026-05-08 登录态搜索发现候选后，逐个打开 SKU 页复核；表内链接均为 `item.jd.com/<sku>.html` 商品页，不使用搜索页作为价格来源。同一型号在京东自营旗舰店和官方/品牌旗舰店同时存在时拆成多行，不合并店铺价格。普通商品原价列取 SKU 页可见参考价、政府补贴前价格、到手价或 PLUS 到手价等上级价格口径，券后价列取 SKU 页购买模块附近当前可见价格、秒杀价、PLUS 价或政府补贴价；预售商品把页面明确标注的预售价单独写入预售价列，原价和券后价不重复填同一个预售数字。预估到手价取 SKU 页截图、左侧商品图/轮播图、活动缩略图经 rapidocr OCR 后能绑定当前商品的到手价、政府补贴价或商品图活动价；本次对所有京东行重新跑了商品图 OCR，修正了 GRPro、R6 Pro、R6S 中由页面券后价误填为到手价的行，其中 R6S 自营为活动缩略图放大 OCR 与视觉复核得到的预估值。京东价格受配送地址、账号、PLUS、国家补贴、店铺券、平台券、库存和 SKU 选择影响，下单前应打开详情页复核。
+京东价格按 2026-05-08 登录态搜索发现候选后，逐个打开 SKU 页复核；表内链接均为 `item.jd.com/<sku>.html` 商品页，不使用搜索页作为价格来源。同一型号在京东自营旗舰店和官方/品牌旗舰店同时存在时拆成多行，不合并店铺价格。普通商品原价列取 SKU 页可见参考价、政府补贴前价格、到手价或 PLUS 到手价等上级价格口径，券后价列取 SKU 页购买模块附近当前可见价格、秒杀价、PLUS 价或政府补贴价；预售商品把页面明确标注的预售价单独写入预售价列，原价和券后价不重复填同一个预售数字。预估到手价取 SKU 页截图、左侧商品图/轮播图、活动缩略图经 rapidocr OCR 后能绑定当前商品的到手价、政府补贴价或商品图活动价；本次对所有京东行重新跑了商品图 OCR，修正了 GRPro、R6 Pro、R6S 中由页面券后价误填为到手价的行。当前 `100331751016` SKU 页标题口径为 `GR6S 二代`，因此已从旧 `R6S/GR6S` 行拆出，单列到 `R6S 二代/GR6S 二代`。京东价格受配送地址、账号、PLUS、国家补贴、店铺券、平台券、库存和 SKU 选择影响，下单前应打开详情页复核。
 
 ## 资料来源
 
@@ -261,3 +264,5 @@
 42. [京东：美的 R6S/GR6S / GR6S 二代，美的京东自营旗舰店，原价 8999 元，券后价 8499 元，商品图 OCR 预估到手 6599 元，2026-05-08 登录态 SKU 页检索](https://item.jd.com/100331751016.html)
 43. [京东：美的 R6S/GR6S / GR6S，美的集团官方旗舰店，原价 8699 元，券后价 7764.2 元，商品图 OCR 预估到手 5699 元，2026-05-08 登录态 SKU 页检索](https://item.jd.com/10141215244260.html)
 44. [什么值得买：美的 R6 Pro/GR6 Pro，5598.9 元，2026-03-25](https://www.smzdm.com/p/170923053/)
+45. [苏宁易购：美的 GR6S / 知味感 R6S 渠道页，标题口径含 0.2s 升温、60L、石墨烯涡轮大热风，2026-05-26 复核](https://product.suning.com/0030000470/12447212275.html)
+46. [IT之家：美的知味感 R6S 二代微蒸烤一体机，文内提到 2600W 鼎沸瞬透蒸汽系统、1150W 微波、0.2 秒瞬热涡轮大热风、双彩屏与 142 道本机菜单，2026-05-18](https://www.ithome.com/0/951/671.htm)
